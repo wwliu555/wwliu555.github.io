@@ -35,6 +35,7 @@ Recent Invited Talks
 
 Recent News
 ======
+- [Nov 2026] One paper got accepted to KDD 2026.
 - [Oct 2026] I received the [Women in RecSys Award](https://recsys.acm.org/recsys26/women-in-recsys/#content-tab-1-2-tab) at RecSys 2026.
 - [Sep 2026] Eight papers accepted to NeurIPS 2026, including one oral (top 1%).
 - [Sep 2026] The Team-ACE report [What Makes Good Agentic Data? An ACE Lens on Data Generation for LLM Agents](https://arxiv.org/pdf/2608.27260) is now available.
