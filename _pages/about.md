@@ -1,4 +1,4 @@
-<img width="852" height="90" alt="image" src="https://github.com/user-attachments/assets/d4a142af-ba5d-45b4-ac47-9d7c4ed89848" />---
+---
 permalink: /
 title: "Biography"
 author_profile: true
@@ -6,6 +6,8 @@ redirect_from:
   - /about/
   - /about.html
 ---
+
+<img width="852" height="90" alt="image" src="https://github.com/user-attachments/assets/d4a142af-ba5d-45b4-ac47-9d7c4ed89848" />
 
 I am currently a tenure-track Associate Professor at the [John Hopcroft Center](http://jhc.sjtu.edu.cn/) and the [APEX Data & Knowledge Management Lab](https://apex.sjtu.edu.cn/members) of [Shanghai Jiao Tong University](http://en.sjtu.edu.cn/). From September 2020 to April 2025, I worked at Huawei Noah’s Ark Lab. I received my Ph.D. in Computer Science and Engineering from [The Chinese University of Hong Kong](http://www.cuhk.edu.hk/english/index.html) in 2020, supervised by [Prof. Pheng Ann Heng](https://appsrv.cse.cuhk.edu.hk/~pheng/index.php) and [Prof. Shengyu Zhang](http://www.cse.cuhk.edu.hk/~syzhang/). Before that, I received my bachelor’s degree in Computer Science and Technology from South China University of Technology in 2016.
 
