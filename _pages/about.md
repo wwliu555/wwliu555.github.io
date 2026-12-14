@@ -1,4 +1,4 @@
----
+<img width="852" height="90" alt="image" src="https://github.com/user-attachments/assets/d4a142af-ba5d-45b4-ac47-9d7c4ed89848" />---
 permalink: /
 title: "Biography"
 author_profile: true
@@ -29,13 +29,15 @@ _Please note_: If you do not receive a reply to your inquiry email, it may simpl
 
 Recent Invited Talks
 ======
+- [Dec 2026] Invited talk at [NeurIPS PALM Workshop](https://palm-neurips-2026.github.io/): _"Memory Makes the Agent: Toward Proactive, Personalized, and Self-Evolving Memory Systems"_
 - [May 2026] Invited talk at [VALSE 2026 Tutorial 1: 智能体AI](https://valser.org/2026/#/program): _"智能体大规模轨迹数据构建及微调"_
 - [Apr 2026] Keynote at [ICLR 2026 MemAgents Workshop](https://sites.google.com/view/memagent-iclr26/): _"Toward the Next Generation of Personalized, Proactive, and Self-Evolving Agents"_
 - [Feb 2026] Invited talk at CCF Beautiful Lake Seminars (BLS, 秀湖会议): _"个性化AI：从意图理解到自主智能体"_
 
 Recent News
 ======
-- [Nov 2026] One paper got accepted to KDD 2026.
+- [Dec 2026] Two papers got accepted to AAAI 2027.
+- [Nov 2026] One paper got accepted to KDD 2027.
 - [Oct 2026] I received the [Women in RecSys Award](https://recsys.acm.org/recsys26/women-in-recsys/#content-tab-1-2-tab) at RecSys 2026.
 - [Sep 2026] Eight papers accepted to NeurIPS 2026, including one oral (top 1%).
 - [Sep 2026] The Team-ACE report [What Makes Good Agentic Data? An ACE Lens on Data Generation for LLM Agents](https://arxiv.org/pdf/2608.27260) is now available.
