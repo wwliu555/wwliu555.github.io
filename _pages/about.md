@@ -7,8 +7,6 @@ redirect_from:
   - /about.html
 ---
 
-<img width="852" height="90" alt="image" src="https://github.com/user-attachments/assets/d4a142af-ba5d-45b4-ac47-9d7c4ed89848" />
-
 I am currently a tenure-track Associate Professor at the [John Hopcroft Center](http://jhc.sjtu.edu.cn/) and the [APEX Data & Knowledge Management Lab](https://apex.sjtu.edu.cn/members) of [Shanghai Jiao Tong University](http://en.sjtu.edu.cn/). From September 2020 to April 2025, I worked at Huawei Noah’s Ark Lab. I received my Ph.D. in Computer Science and Engineering from [The Chinese University of Hong Kong](http://www.cuhk.edu.hk/english/index.html) in 2020, supervised by [Prof. Pheng Ann Heng](https://appsrv.cse.cuhk.edu.hk/~pheng/index.php) and [Prof. Shengyu Zhang](http://www.cse.cuhk.edu.hk/~syzhang/). Before that, I received my bachelor’s degree in Computer Science and Technology from South China University of Technology in 2016.
 
 I received the Best Paper Award at DLP-RecSys 2023, Women in RecSys Award 2026, and the SJTU Top Ten Vertical-Domain Large Language Models Award in 2026. Our [ToolACE series model](https://huggingface.co/Team-ACE/ToolACE-2-Llama-3.1-8B) achieved the highest score among 8B-scale models on the [Berkeley Function Calling Leaderboard](https://gorilla.cs.berkeley.edu/leaderboard.html) (BFCL-v3), with over 900k total downloads.
