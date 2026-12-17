@@ -36,6 +36,7 @@ Recent Invited Talks
 
 Recent News
 ======
+- [Dec 2026] Three papers got accepted to ICLR 2027.
 - [Dec 2026] Two papers got accepted to AAAI 2027.
 - [Nov 2026] One paper got accepted to KDD 2027.
 - [Oct 2026] I received the [Women in RecSys Award](https://recsys.acm.org/recsys26/women-in-recsys/#content-tab-1-2-tab) at RecSys 2026.
